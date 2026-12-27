@@ -1,11 +1,12 @@
-# COSMO build walkthrough
+# Hackathon build plan
+
+> This is the plan the team wrote at the start of NASA Space Apps Cairo 2026, on the evening of 13 November 2026, and followed through the night. It is kept as a record of how Cosmo was built. Some parts changed along the way; the [README](../README.md) and [ARCHITECTURE.md](ARCHITECTURE.md) describe what was actually built.
 
 From Friday 19:53 to submission on Saturday 13:00 (Cairo time). Build ends at 08:00.
 Each phase ends with a pushed commit and a working live link. **Checkpoint** marks a decision the team lead approves before the next step starts.
 
 - Repo: https://github.com/Ahmed-mahd/NASA-space-apps--Cosmo
-- Design: `claude/cosmo-design.md` in the Claude project
-- Source verdicts: `claude/data-sources-verdicts.md` in the Claude project
+- Data sources: [DATA_SOURCES.md](DATA_SOURCES.md)
 
 ## 1. How the app is structured
 

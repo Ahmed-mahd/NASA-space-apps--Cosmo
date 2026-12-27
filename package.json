@@ -2,6 +2,13 @@
   "name": "cosmo",
   "version": "0.1.0",
   "private": true,
+  "description": "Voice-first AI health companion for astronauts on long-duration missions. NASA Space Apps Cairo 2026.",
+  "license": "MIT",
+  "homepage": "https://cosmo-health.vercel.app",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Ahmed-mahd/NASA-space-apps--Cosmo.git"
+  },
   "scripts": {
     "dev": "next dev",
     "build": "next build",
